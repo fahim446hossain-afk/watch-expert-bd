@@ -1,0 +1,8 @@
+{
+  "name": "Watch Expert BD",
+  "description": "A comprehensive business management tool with a natural language interface for managing stock, sales, and customers.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

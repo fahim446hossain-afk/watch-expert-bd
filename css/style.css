@@ -1,0 +1,134 @@
+:root {
+    --safe-area-inset-bottom: env(safe-area-inset-bottom, 20px);
+    --safe-area-inset-top: env(safe-area-inset-top, 0px);
+    --slate-900: #0f172a;
+    --slate-800: #1e293b;
+    --slate-400: #94a3b8;
+}
+
+@media print {
+    .no-print { display: none !important; }
+    body { background: white !important; overflow: visible !important; height: auto !important; }
+}
+
+/* Liberation of the Document Scroll for Site Mode */
+html, body { 
+    height: auto; 
+    min-height: 100%;
+    width: 100%; 
+    margin: 0; 
+    padding: 0; 
+    overflow-x: hidden;
+    overflow-y: auto; /* Enable natural browser scrolling */
+    background: #f8fafc;
+    -webkit-overflow-scrolling: touch;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    color: var(--slate-900);
+}
+
+/* Perfect Fluid Scrolling Utility */
+.perfect-scroll {
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scroll-behavior: smooth;
+}
+
+.scroll-x {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none; 
+}
+
+.scroll-x::-webkit-scrollbar {
+    display: none;
+}
+
+/* Custom Premium Scrollbar */
+.scrollbar-premium::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.scrollbar-premium::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.scrollbar-premium::-webkit-scrollbar-thumb {
+    background: rgba(15, 23, 42, 0.1);
+    border-radius: 10px;
+}
+
+.scrollbar-premium:hover::-webkit-scrollbar-thumb {
+    background: rgba(15, 23, 42, 0.2);
+}
+
+/* Input Optimization - Forced Visibility */
+input, textarea, select {
+    color: #0f172a !important;
+    caret-color: #f59e0b !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.01em;
+}
+
+/* Modal Specific Input Fixes */
+.bg-white input, .bg-white textarea, .bg-white select {
+    color: #0f172a !important;
+    background-color: #f8fafc !important;
+}
+
+.bg-white input:focus, .bg-white textarea:focus {
+    background-color: #ffffff !important;
+}
+
+::placeholder {
+    font-weight: 600 !important;
+    color: #94a3b8 !important;
+    opacity: 0.6;
+}
+
+/* Dark context overrides */
+.bg-slate-900 input, .bg-slate-900 textarea, .bg-slate-900 select {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.active-tap {
+    transition: transform 0.1s ease-out;
+}
+.active-tap:active {
+    transform: scale(0.97);
+}
+
+@keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+}
+
+.animate-slide-up {
+    animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Premium Animations */
+@keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+    animation: spin-slow 12s linear infinite;
+    transform-origin: center;
+}

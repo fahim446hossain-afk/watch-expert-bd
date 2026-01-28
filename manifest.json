@@ -1,0 +1,22 @@
+
+{
+  "name": "Chronos Expert BD",
+  "short_name": "Chronos POS",
+  "description": "Premium Smart Sales & Inventory Management Assistant",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://img.icons8.com/color/192/000000/clock--v1.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://img.icons8.com/color/512/000000/clock--v1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
